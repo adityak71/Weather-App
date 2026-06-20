@@ -1,6 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;500;600;700&display=swap');
 
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Merriweather Sans',sans-serif;
+}
+
+:root{
+    --glass:rgba(255,255,255,0.12);
+    --glass-border:rgba(255,255,255,0.18);
+    --white:#ffffff;
+    --white-light:rgba(255,255,255,0.8);
+    --shadow:0 8px 32px rgba(0,0,0,0.25);
+}
+
+html,body{
+    min-height:100%;
+    overflow-x:hidden;
+}
+
+body{
+    background:#0f172a;
+}
+
+.wrapper{
+    min-height:100vh;
+    width:100%;
+    color:var(--white);
+    background:
+    linear-gradient(135deg,#0f172a 0%,#1e3a8a 50%,#2563eb 100%);
+}
+
+h1{
+    text-align:center;
+    text-transform:uppercase;
+    padding-top:1rem;
+    font-size:1.8rem;
+    letter-spacing:3px;
+}
+
+.tab-container{
+    width:90%;
+    max-width:650px;
+    margin:1.5rem auto;
+    display:flex;
+    gap:10px;
+    padding:8px;
+    background:var(--glass);
+    backdrop-filter:blur(20px);
+    border:1px solid var(--glass-border);
+    border-radius:22px;
+    box-shadow:var(--shadow);
+}
+
+.tab{
+    flex:1;
+    text-align:center;
+    letter-spacing:1.75px;
+    cursor:pointer;
+    padding:14px;
+    border-radius:16px;
+    transition:.3s;
+}
 
 .tab.current-tab{
-    background-color: rgba(219, 226, 239, 0.5);
-    border-radius: 4px;
+    background:rgba(255,255,255,.18);
 }
+
+.Weather-container{
+    margin-top:.5rem;
+}
+
+.sub-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.btn{
+    all:unset;
+    cursor:pointer;
+    padding:12px 24px;
+    border-radius:14px;
+    background:linear-gradient(135deg,#60a5fa,#2563eb);
+    color:white;
+    font-size:.85rem;
+    font-weight:600;
+}
+
+.grant-location-container,
+.loading-container,
+.user-info-container,
+.form-container{
+    display:none;
+}
+
+.grant-location-container.active,
+.loading-container.active,
+.user-info-container.active,
+.form-container.active{
+    display:flex;
+}
+
+.grant-location-container{
+    padding:2rem;
+    background:var(--glass);
+    border:1px solid var(--glass-border);
+    border-radius:24px;
+}
+
+.form-container{
+    width:90%;
+    max-width:650px;
+    margin:0 auto 2rem;
+    gap:12px;
+}
+
+.form-container input{
+    all:unset;
+    flex:1;
+    height:52px;
+    padding:0 20px;
+    border-radius:14px;
+    background:var(--glass);
+    border:1px solid var(--glass-border);
+}
+
+.form-container .btn{
+    width:52px;
+    height:52px;
+    padding:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+}
+
+.form-container input::placeholder{
+    color: rgba(255,255,255,0.45);
+}
+
+.user-info-container.active{
+    gap:.4rem;
+}
+
+.name{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.name p{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.name img{
+    width:32px;
+    height:32px;
+}
+
+.user-info-container p[data-weatherDesc]{
+    font-size:1.1rem;
+}
+
+.user-info-container img[data-weatherIcon]{
+    width:90px;
+    height:90px;
+}
+
+.user-info-container p[data-temp]{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.parameter-container{
+    width:min(95%,900px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+    margin-top:1rem;
+    flex-wrap:nowrap;
+}
+
+.parameter{
+    width:30%;
+    max-width:220px;
+    min-width:170px;
+    padding:1rem;
+    background:var(--glass);
+    border:1px solid var(--glass-border);
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+.parameter img{
+    width:45px;
+    height:45px;
+}
+
+.parameter p:first-of-type{
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+@media(max-width:768px){
+    .parameter-container{
+        flex-wrap:wrap;
+    }
+
+    .parameter{
+        width:100%;
+        max-width:320px;
+    }
+}
+
+
+
+

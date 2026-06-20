@@ -1,11 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wheater App</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <link rel="stylesheet" href="css/style.css"/>
 </head>
+
 <body>
     <div class="wrapper">
         <h1>Weather App</h1>
@@ -17,68 +20,66 @@
 
         <div class="Weather-container">
             <!-- grant location container -->
-             <div class="grant-location-container">
-                <img src="./assets/location.png" alt="Location" width="80" height="80" loading="lazy">
+            <div class="sub-container grant-location-container">
+                <img src="./assets/location.png" alt="Location" width="80" height="80" loading="lazy" />
                 <p>Grant Location Access</p>
                 <p>Allow Access To Get Weather Information</p>
                 <button class="btn" data-grantAccess>Grant Access</button>
-             </div>
-        </div>
-
-        <!-- search wheater form -->
-        <form class="form-container" data-searchForm>
-            <input placeholder="Search For City..." data-searchInput>
-            <button class="btn" type="submit"> 
-                <img src="./assets/search.png" alt="Search" width="20" height="20" loading="lazy">
-            </button>
-        </form>
-
-        <!-- loading screen cointainer -->
-         <div class="loading-container">
-            <img src="./assets/loading.gif" width="150" height="150">
-            <p>Loading</p>
-         </div>
-
-
-        <!-- show weather information -->
-         <div class="user-info-container">
-            <!-- city name and flag -->
-            <div class="name">
-                <p data-cityName></p>
-                <img data-countryIcon>
             </div>
-            <!-- weather discription -->
-            <p data-weatherDesc></p>
-            <!-- weather icon -->
-            <img data-weatherIcon>
-            <!-- weather temprature -->
-            <p data-temp></p>
 
-            <!-- 3 card parameter -->
-             <div class="parameter-container">
-                <!-- card 1 -->
-                <div class="parameter">
-                    <img src="./assets/wind.png">
-                    <p>Wind Speed</p>
-                    <p data-windSpeed></p>
-                </div>
-                <!-- card 2 -->
-                <div class="parameter">
-                    <img src="./assets/humidity.png">
-                    <p>Humidity</p>
-                    <p data-humidity></p>
-                </div>
-                <!-- card 3 -->
-                <div class="parameter">
-                    <img src="./assets/cloud.png">
-                    <p>Clouds</p>
-                    <p data-cloudiness></p>
-                </div>
-             </div>
-         </div>
+            <!-- search wheater form -->
+            <form class="form-container" data-searchForm>
+                <input placeholder="Search For City..." data-searchInput />
+                <button class="btn" type="submit">
+                    <img src="./assets/search.png" alt="Search" width="20" height="20" loading="lazy" />
+                </button>
+            </form>
 
-        
+            <!-- loading screen cointainer -->
+            <div class="sub-container loading-container">
+                <img src="./assets/loading.gif" width="150" height="150" />
+                <p>Loading</p>
+            </div>
+
+            <!-- show weather information -->
+            <div class="sub-container user-info-container">
+                <!-- city name and flag -->
+                <div class="name">
+                    <p data-cityName></p>
+                    <img data-countryIcon />
+                </div>
+                <!-- weather discription -->
+                <p data-weatherDesc></p>
+                <!-- weather icon -->
+                <img data-weatherIcon />
+                <!-- weather temprature -->
+                <p data-temp></p>
+
+                <!-- 3 card parameter -->
+                <div class="parameter-container">
+                    <!-- card 1 -->
+                    <div class="parameter">
+                        <img src="./assets/wind.png" />
+                        <p>Wind Speed</p>
+                        <p data-windSpeed></p>
+                    </div>
+                    <!-- card 2 -->
+                    <div class="parameter">
+                        <img src="./assets/humidity.png" />
+                        <p>Humidity</p>
+                        <p data-humidity></p>
+                    </div>
+                    <!-- card 3 -->
+                    <div class="parameter">
+                        <img src="./assets/cloud.png" />
+                        <p>Clouds</p>
+                        <p data-cloudiness></p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
     <script src="./script/app.js"></script>
 </body>
+
 </html>
