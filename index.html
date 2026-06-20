@@ -25,14 +25,16 @@
              </div>
         </div>
 
-        <!-- search wheater page -->
-        <div class="form-container">
-            <input placeholder="Search For City" data-searchInput">
-            <button class="btn" > <img src="./assets/search.png" alt="Search" width="20" height="20" loading="lazy"></button>
-        </div>
+        <!-- search wheater form -->
+        <form class="form-container" data-searchForm>
+            <input placeholder="Search For City..." data-searchInput>
+            <button class="btn" type="submit"> 
+                <img src="./assets/search.png" alt="Search" width="20" height="20" loading="lazy">
+            </button>
+        </form>
 
         <!-- loading screen cointainer -->
-         <div class="loading-cointainer">
+         <div class="loading-container">
             <img src="./assets/loading.gif" width="150" height="150">
             <p>Loading</p>
          </div>
@@ -46,7 +48,7 @@
                 <img data-countryIcon>
             </div>
             <!-- weather discription -->
-            <p data-weatherDesc"></p>
+            <p data-weatherDesc></p>
             <!-- weather icon -->
             <img data-weatherIcon>
             <!-- weather temprature -->
@@ -77,5 +79,6 @@
 
         
     </div>
+    <script src="./script/app.js"></script>
 </body>
 </html>
