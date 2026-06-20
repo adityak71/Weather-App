@@ -107,10 +107,37 @@ h1{
 }
 
 .grant-location-container{
+    width:90%;
+    max-width:500px;
+
+    margin:0 auto;
+
     padding:2rem;
+
     background:var(--glass);
     border:1px solid var(--glass-border);
     border-radius:24px;
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    box-shadow:var(--shadow);
+}
+
+.grant-location-container img{
+    margin-bottom:1rem;
+}
+
+.grant-location-container p:first-of-type{
+    font-size:1.8rem;
+    font-weight:700;
+    margin-bottom:.5rem;
+}
+
+.grant-location-container p:last-of-type{
+    text-align:center;
+    color:var(--white-light);
+    margin-bottom:1.5rem;
 }
 
 .form-container{

@@ -8,7 +8,7 @@ A modern weather application that provides real-time weather information for cit
 
 ## 🔗 Links
 
-🌐 [Live Website](https://i-will-update-it-later.vercel.app)
+🌐 [Live Website](https://live-weather-forecasting.vercel.app)
 
 💻 [Source Code](https://github.com/adityak71/weather-app)
 
