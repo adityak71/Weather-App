@@ -226,3 +226,180 @@ h1{
 
 
 
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+@keyframes glow{
+    0%,100%{
+        box-shadow:0 0 0 rgba(255,255,255,0);
+    }
+    50%{
+        box-shadow:0 0 25px rgba(255,255,255,0.15);
+    }
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.05);
+    }
+}
+
+/* =========================
+   PAGE LOAD
+========================= */
+
+h1{
+    animation:fadeInUp .8s ease;
+}
+
+.tab-container{
+    animation:fadeInUp 1s ease;
+}
+
+.form-container.active,
+.grant-location-container.active,
+.user-info-container.active{
+    animation:fadeInUp .6s ease;
+}
+
+/* =========================
+   TAB EFFECTS
+========================= */
+
+.tab{
+    transition:
+        background .3s ease,
+        transform .3s ease;
+}
+
+.tab:hover{
+    transform:translateY(-2px);
+}
+
+.tab.current-tab{
+    animation:glow 2.5s infinite;
+}
+
+/* =========================
+   BUTTON EFFECTS
+========================= */
+
+.btn{
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(96,165,250,0.35);
+}
+
+.btn:active{
+    transform:scale(.96);
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.form-container input{
+    transition:
+        border-color .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.form-container input:focus{
+    transform:scale(1.01);
+    box-shadow:0 0 20px rgba(255,255,255,.12);
+}
+
+/* =========================
+   WEATHER ICON
+========================= */
+
+.user-info-container img[data-weatherIcon]{
+    animation:float 3s ease-in-out infinite;
+}
+
+/* =========================
+   TEMPERATURE
+========================= */
+
+.user-info-container p[data-temp]{
+    animation:fadeInUp .8s ease;
+}
+
+/* =========================
+   WEATHER CARDS
+========================= */
+
+.parameter{
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        background .3s ease;
+}
+
+.parameter:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+    background:rgba(255,255,255,.16);
+}
+
+.parameter img{
+    transition:transform .3s ease;
+}
+
+.parameter:hover img{
+    transform:scale(1.12);
+}
+
+/* stagger animation */
+
+.parameter:nth-child(1){
+    animation:fadeInUp .6s ease;
+}
+
+.parameter:nth-child(2){
+    animation:fadeInUp .8s ease;
+}
+
+.parameter:nth-child(3){
+    animation:fadeInUp 1s ease;
+}
+
+/* =========================
+   FLAG
+========================= */
+
+.name img{
+    animation:pulse 3s infinite;
+}
